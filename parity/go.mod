@@ -1,9 +1,9 @@
-module github.com/hanzoai/sqlcipher/parity
+module hanzo.ai/sqlcipher/parity
 
 go 1.26.8
 
 require (
-	github.com/hanzoai/sqlcipher v0.1.0
+	hanzo.ai/sqlcipher v0.1.0
 	modernc.org/sqlite v1.48.0
 )
 
@@ -19,4 +19,4 @@ require (
 	modernc.org/memory v1.11.0 // indirect
 )
 
-replace github.com/hanzoai/sqlcipher => ..
+replace hanzo.ai/sqlcipher => ..
