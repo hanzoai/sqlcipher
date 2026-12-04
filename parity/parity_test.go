@@ -17,7 +17,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/hanzoai/sqlcipher"
+	"hanzo.ai/sqlcipher"
 	_ "modernc.org/sqlite"
 )
 

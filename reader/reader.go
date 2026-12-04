@@ -41,7 +41,7 @@ import (
 	"path/filepath"
 	"time"
 
-	"github.com/hanzoai/sqlcipher"
+	"hanzo.ai/sqlcipher"
 	_ "modernc.org/sqlite" // registers the "sqlite" driver this opens through
 	"modernc.org/sqlite/vfs"
 )

@@ -11,7 +11,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/hanzoai/sqlcipher"
+	"hanzo.ai/sqlcipher"
 )
 
 var key = func() []byte {
